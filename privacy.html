@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vyana — Privacy Policy</title>
+<meta name="description" content="Vyana's privacy policy. Your wellness data stays on your device. Anonymous usage counts are opt-in and revocable." />
+<style>
+  :root {
+    --text-1: #1a2f3f;
+    --text-2: #3d5a6e;
+    --accent-deep: #16736f;
+    --bg: #f7fbfc;
+    --card: #ffffff;
+    --border: rgba(22, 115, 111, 0.16);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px 80px;
+    background: var(--bg);
+    color: var(--text-1);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    padding: 44px 40px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+  }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.2px; }
+  .meta { color: var(--text-2); font-size: 14px; margin: 0 0 28px; }
+  h2 {
+    font-size: 19px;
+    margin: 34px 0 10px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p, li { color: var(--text-2); }
+  strong { color: var(--text-1); }
+  ul { padding-left: 22px; }
+  li { margin: 7px 0; }
+  code {
+    background: rgba(22, 115, 111, 0.08);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  a { color: var(--accent-deep); }
+  .lede {
+    font-size: 17px;
+    color: var(--text-1);
+    background: rgba(22, 115, 111, 0.06);
+    padding: 14px 18px;
+    border-radius: 10px;
+    border-left: 3px solid var(--accent-deep);
+  }
+  footer {
+    max-width: 720px;
+    margin: 22px auto 0;
+    color: var(--text-2);
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vyana — Privacy Policy</h1>
+  <p class="meta">Last updated: 7 August 2026 · Applies to Vyana version 1.0.0</p>
+
+  <p class="lede">Vyana is built on a single principle: <strong>your inner life is yours.</strong></p>
+
+  <h2>What stays on your device</h2>
+  <p>
+    Everything about how you feel. Vyana stores your practice sessions, mood and stress
+    check-ins, tasks, preferences and insights <strong>locally in your browser</strong>
+    (IndexedDB and extension storage). This data is never transmitted, never sold, and never
+    used to train any model. There is no account, no sign-in, and no server that holds it.
+  </p>
+  <p>Vyana does not read the content of the pages you visit.</p>
+
+  <h2>Optional, anonymous usage counts</h2>
+  <p>
+    Vyana can send <strong>anonymous, aggregate usage counts</strong> — for example "a
+    breathing session was completed", "a break reminder was shown", or which practice was
+    chosen. This exists only to tell us whether features are useful.
+  </p>
+  <p><strong>This is off by default.</strong> Nothing is transmitted unless you explicitly turn it on.</p>
+  <p>When it is on:</p>
+  <ul>
+    <li>We send <strong>anonymous, funnel-level events only.</strong></li>
+    <li>
+      We <strong>never</strong> send your mood or stress values, your notes or tasks, your
+      session history, the contents of any page you visit, or anything that identifies you.
+    </li>
+    <li>A random, non-identifying device id is used so counts are not double-tallied.</li>
+    <li>Our processor is <strong>PostHog</strong>. Nothing is shared with any other third party.</li>
+  </ul>
+  <p>
+    <strong>You can change your mind at any time.</strong> Open Vyana's settings (Options) and
+    toggle <em>"Share anonymous usage counts"</em> off. When it is off, Vyana makes no network
+    requests at all.
+  </p>
+  <p>
+    We do not sell your data, use it for advertising, or use it to determine creditworthiness
+    or lending eligibility.
+  </p>
+
+  <h2>Permissions and why</h2>
+  <ul>
+    <li><code>storage</code> — save your sessions, tasks and settings locally.</li>
+    <li>
+      <code>activeTab</code> / <code>scripting</code> — draw the breathing overlay and the
+      screen-colour filter on the page you are on, when you ask for them.
+    </li>
+    <li>
+      <code>alarms</code> / <code>notifications</code> — deliver your opt-in break reminders
+      and focus-session completion notice.
+    </li>
+    <li>
+      <code>idle</code> — notice when you step away, so a break reminder is not counted
+      against you while you are not at the machine.
+    </li>
+    <li><code>offscreen</code> — play ambient audio.</li>
+    <li><code>sidePanel</code> — host the Vyana side panel.</li>
+    <li>
+      host access (<code>&lt;all_urls&gt;</code>) — required so the breathing overlay, the
+      colour filter and the floating Vyana bubble can appear on whichever site you are
+      working on. Vyana does <strong>not</strong> read page content, and sends nothing about
+      the pages you visit.
+    </li>
+  </ul>
+
+  <h2>Things worth knowing</h2>
+  <ul>
+    <li>
+      Vyana <strong>replaces your browser's New Tab page</strong> with its calm home screen.
+      This is part of the extension and applies while it is installed.
+    </li>
+    <li>
+      Vyana shows a small <strong>floating bubble</strong> on web pages, with quick access to
+      breathing, focus, tasks and colour. Its colour reflects a wellness state computed
+      entirely on your device from signals Vyana already owns (time since a break, focus
+      state, sessions today). It never inspects page content or keystrokes. You can dismiss
+      it per-site or turn it off entirely.
+    </li>
+  </ul>
+
+  <h2>Your control</h2>
+  <ul>
+    <li>Analytics is off unless you switch it on, and can be switched off again at any time in Options.</li>
+    <li>All your data can be exported or permanently deleted from Options.</li>
+    <li>Uninstalling Vyana removes all local data.</li>
+  </ul>
+
+  <h2>Not medical advice</h2>
+  <p>
+    Vyana offers breathing and mindfulness practices for everyday stress. It is not a medical
+    device and does not diagnose, treat or cure any condition. If you are struggling, please
+    speak to a qualified professional.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions, data requests, or anything else:
+    <a href="mailto:vyana.ai.contact@gmail.com">vyana.ai.contact@gmail.com</a>
+  </p>
+  <p>
+    We aim to respond within 7 days. If you want your data removed, note that Vyana holds
+    nothing on a server — uninstalling the extension, or using <em>Delete everything</em> in
+    Options, removes it all from your device.
+  </p>
+</main>
+<footer>Vyana · a quiet companion for the workday</footer>
+</body>
+</html>
